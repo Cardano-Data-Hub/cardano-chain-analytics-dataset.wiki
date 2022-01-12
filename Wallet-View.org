@@ -1,4 +1,4 @@
-|Column|Description|
-|---+---|
-|block_id|primary key of block in dbsync|
-|block_no|actual block number|
+|Column             |Description                               |
+|------------------ +------------------------------------------|
+|block_id           | primary key of block in dbsync           |
+|block_no           |            actual block number           |
